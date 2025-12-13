@@ -16,19 +16,19 @@
         };
         slot0_partition: partition@5000 {
             label = "image-0";
-            reg = <0x00005000 0x39000>;    /* 228KB */
+            reg = <0x00005000 0x3a000>;    /* 232KB */
         };
-        slot1_partition: partition@3e000 {
+        slot1_partition: partition@3f000 {
             label = "image-1";
-            reg = <0x0003e000 0x39000>;    /* 228KB */
+            reg = <0x0003f000 0x3b000>;    /* 236KB - one sector larger */
         };
-        scratch_partition: partition@77000 {
-            label = "image-scratch";
-            reg = <0x00077000 0x4000>;     /* 16KB */
-        };
-        storage_partition: partition@7b000 {
+        storage_partition: partition@7a000 {
             label = "storage";
-            reg = <0x0007b000 0x3000>;     /* 12KB */
+            reg = <0x0007a000 0x3000>;     /* 12KB */
+        };
+        logs_partition: partition@7d000 {
+            label = "logs";
+            reg = <0x0007d000 0x3000>;     /* 12KB */
         };
     };
 };
